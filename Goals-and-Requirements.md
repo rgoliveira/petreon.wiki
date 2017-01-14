@@ -7,7 +7,9 @@
   2.  NPO can mark campaigns as adopted
   3.  NPO can remove campaigns
   4.  NPO can batch create new campaigns - stretch goal
-  5.  Manage user account
+  5.  Manage user account (Manage paypal account, organizational contact information, description)
+
+
 * User(Consumer) Kudo's of doges with the eventual goal of monetary donation
 
 
