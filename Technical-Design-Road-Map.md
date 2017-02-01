@@ -1,20 +1,20 @@
-#Database
-* choose database technology based on PHP's limits / constraints
-  * Barring strong objections before serious development, we're going with postgreSQL
-* Complete Database ERD
-* script database
-* figure out migration strategy
+# General
 
-#React Frontend
-* NPO user
-  1. Campaign list view
-  2. Campaign view
-  2. Add Campaign view
-  3. manage user account view
+- [**Git**hub](https://github.com/rgoliveira/petreon)
+- [Travis CI](https://travis-ci.org/rgoliveira/petreon)
+- Docker containers (dev and production)
+- nginx
 
-* Consumer user
-  -- needs more thought
+# API / backend
 
- 
-#API
+- Flask Framework (Python)
+    - SQLAlchemy (DB models)
+    - Alembic (DB migrations)
+- Tests: unit tests with pytest [WIP]
 
+# Frontend
+
+- HTML / CSS / Javascript
+- React
+- Node/npm (dependency management, deploy, dev environment)
+- Tests: nothing yet
